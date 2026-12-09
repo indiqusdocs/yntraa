@@ -84,15 +84,15 @@ export default [
   },
   {
     path: '/docs',
-    component: ComponentCreator('/docs', 'e92'),
+    component: ComponentCreator('/docs', 'bf9'),
     routes: [
       {
         path: '/docs',
-        component: ComponentCreator('/docs', 'b22'),
+        component: ComponentCreator('/docs', '57f'),
         routes: [
           {
             path: '/docs',
-            component: ComponentCreator('/docs', '003'),
+            component: ComponentCreator('/docs', 'fed'),
             routes: [
               {
                 path: '/docs/category/account-centre',
@@ -325,6 +325,18 @@ export default [
               {
                 path: '/docs/ReleaseNotes/Ver1000',
                 component: ComponentCreator('/docs/ReleaseNotes/Ver1000', 'db9'),
+                exact: true,
+                sidebar: "sidebar4"
+              },
+              {
+                path: '/docs/ReleaseNotes/Ver1021',
+                component: ComponentCreator('/docs/ReleaseNotes/Ver1021', '6aa'),
+                exact: true,
+                sidebar: "sidebar4"
+              },
+              {
+                path: '/docs/ReleaseNotes/Ver1300',
+                component: ComponentCreator('/docs/ReleaseNotes/Ver1300', 'ee4'),
                 exact: true,
                 sidebar: "sidebar4"
               },

@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ca21f1c8e9f8d0cc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "ManagingNetworkRules"
-            }
-          },
-          {
             "id": "5da4f9cf2d73ea46",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses.md",
+                "file": "docs/ReleaseNotes/Ver1300.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ManagingIPAddresses"
+              "title": "Ver1300"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -188,22 +173,26 @@
   },
   "active": "5da4f9cf2d73ea46",
   "lastOpenFiles": [
-    "build/docs/Subscribers/ToolsandUtilities/AddingVPNGateways/index.html",
-    "build/docs/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs/index.html",
-    "build/docs/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages/index.html",
-    "build/docs/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints/index.html",
-    "build/docs/Subscribers/ToolsandUtilities/AddingVPNGateways",
-    "build/docs/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages",
-    "build/docs/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints",
-    "build/docs/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs",
-    "build/docs/Subscribers/ToolsandUtilities",
-    "build/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation/index.html",
-    "build/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume/index.html",
+    "build/blog/atom.xml",
+    "build/blog/rss.xml",
+    "build/search-index.json",
+    "build/sitemap.xml",
+    "build/docs/Subscribers/SystemRequirements/index.html",
+    "build/docs/Subscribers/SystemRequirements",
+    "build/docs/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList/index.html",
+    "build/docs/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket/index.html",
+    "build/docs/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails/index.html",
+    "build/docs/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket/index.html",
+    "build/docs/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage/index.html",
+    "docs/ReleaseNotes/Ver1021.md",
+    "docs/ReleaseNotes/Ver1300.md",
+    "docs/ReleaseNotes/Ver1000.md",
+    "docs/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules.md",
+    "docs/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses.md",
     "build/icons/home.svg",
     "docs/Subscribers/NetworkandSecurity/NATGateways/_ManagingNATGateways.md",
     "docs/Subscribers/NetworkandSecurity/NATGateways/_AboutNATGateways.md",
     "docs/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances.md",
-    "docs/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules.md",
     "docs/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard.md",
     "docs/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations.md",
     "docs/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters.md",
@@ -221,10 +210,6 @@
     "docs/Subscribers/Compute/WindowsInstances/ManagingNetworks.md",
     "docs/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points.md",
     "docs/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/ViewingGraphs.md",
-    "docs/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations.md",
     "build/img/undraw_docusaurus_tree.svg",
     "build/img/undraw_docusaurus_react.svg",
     "build/img/undraw_docusaurus_mountain.svg",

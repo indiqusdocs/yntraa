@@ -212,17 +212,17 @@
       "plugin": "138e0e15"
     }
   },
-  "/docs-e92": {
+  "/docs-bf9": {
     "__comp": "5e95c892",
     "__context": {
       "plugin": "aba21aa0"
     }
   },
-  "/docs-b22": {
+  "/docs-57f": {
     "__comp": "a7bd4aaa",
     "__props": "0058b4c6"
   },
-  "/docs-003": {
+  "/docs-fed": {
     "__comp": "a94703ab"
   },
   "/docs/category/account-centre-23a": {
@@ -380,6 +380,14 @@
   "/docs/ReleaseNotes/Ver1000-db9": {
     "__comp": "17896441",
     "content": "2e75089c"
+  },
+  "/docs/ReleaseNotes/Ver1021-6aa": {
+    "__comp": "17896441",
+    "content": "172b7d0a"
+  },
+  "/docs/ReleaseNotes/Ver1300-ee4": {
+    "__comp": "17896441",
+    "content": "c98a88a4"
   },
   "/docs/Subscribers/AccountCentre/AccountProfile-516": {
     "__comp": "17896441",

@@ -96,6 +96,16 @@
               "sidebar": "sidebar4"
             },
             {
+              "id": "ReleaseNotes/Ver1021",
+              "path": "/docs/ReleaseNotes/Ver1021",
+              "sidebar": "sidebar4"
+            },
+            {
+              "id": "ReleaseNotes/Ver1300",
+              "path": "/docs/ReleaseNotes/Ver1300",
+              "sidebar": "sidebar4"
+            },
+            {
               "id": "Subscribers/AccountCentre/AccountProfile",
               "path": "/docs/Subscribers/AccountCentre/AccountProfile",
               "sidebar": "sidebar1"
