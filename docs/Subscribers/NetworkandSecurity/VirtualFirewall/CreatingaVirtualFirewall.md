@@ -10,7 +10,7 @@ Creating a virtual firewall allows you to deploy a firewall instance to secure a
 1. Navigate to the **Network and Security > Virtual Firewalls**. The following screen appears: 
    ![Virtual Firewall Lists](img/numberofvf.png)
 2. Click **New Virtual Firewall**. The following screen appears: 
-   ![VF Config](img/vfconfignew.png)
+   ![VF Configuration](img/vfconfigaz.png)
    ![VF Detail](img/vfdetailsnewnew.png)
 3. Select your Availability Zone.
 4. Select the virtual firewall provider from the dropdown.
