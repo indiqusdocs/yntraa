@@ -7,7 +7,7 @@ export default {
   "title": "Yntraa Cloud Technical Documentation",
   "tagline": "Welcome to Yntraa Cloud! A powerful platform designed to simplify and enhance the management of your cloud and network services.\nExplore our comprehensive User Guide, helpful FAQs, and detailed Knowledge Base to streamline operations, automate tasks, and optimize your digital services.",
   "favicon": "img/favicon.ico",
-  "url": "https://docs.yntraacloud.ai",
+  "url": "https://yntraacloud.ai",
   "baseUrl": "/",
   "organizationName": "",
   "projectName": "",
@@ -23,7 +23,7 @@ export default {
   },
   "stylesheets": [
     {
-      "href": "https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap",
+      "href": "https://googleapis.com",
       "rel": "stylesheet"
     }
   ],
@@ -32,7 +32,17 @@ export default {
       "classic",
       {
         "docs": {
-          "sidebarPath": "C:\\Users\\ysharma\\yntraa\\sidebars.js"
+          "sidebarPath": "C:\\Users\\ysharma\\yntraa\\sidebars.js",
+          "includeCurrentVersion": true,
+          "versions": {
+            "1.0.0.0": {
+              "badge": true
+            },
+            "current": {
+              "label": "Next (WIP)",
+              "path": "next"
+            }
+          }
         },
         "blog": {
           "showReadingTime": true
@@ -93,18 +103,31 @@ export default {
           "label": "Release Notes"
         },
         {
+          "type": "html",
+          "position": "right",
+          "className": "navbar-ver-label",
+          "value": "Version"
+        },
+        {
+          "type": "docsVersionDropdown",
+          "position": "right",
+          "className": "navbar-ver-dropdown",
+          "dropdownItemsBefore": [],
+          "dropdownItemsAfter": []
+        },
+        {
           "type": "dropdown",
           "label": "Resources",
           "position": "left",
           "items": [
             {
               "label": "One Yotta User Guide",
-              "href": "https://docs.yntraacloud.ai/PDFs/OneYottaUserGuide.pdf"
+              "href": "https://yntraacloud.ai"
             }
           ]
         },
         {
-          "href": "https://portal.yntraacloud.ai",
+          "href": "https://yntraacloud.ai",
           "label": "Yntraa Cloud Platform",
           "position": "right",
           "className": "button button--primary"
