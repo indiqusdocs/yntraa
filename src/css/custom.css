@@ -7,6 +7,15 @@
 /* You can override the default Infima variables here. */
 
 /* The following two code blocks define how the cards appear for the json file. */
+.navbar-ver-label {
+  padding-right: 0px;
+  font-weight: 500;
+}
+
+.navbar-ver-dropdown > .navbar__link {
+  padding-left: 0;
+}
+
 
 /* Truncate text to 3 lines */
 .text--truncate {

@@ -22,8 +22,12 @@ To create a VPC, follow these steps:
 7. Enter a name in **Name Your Virtual Private Cloud**.
 8. Select the **I have read and agreed to the End User License Agreement and Privacy Policy** option, and click the **Buy Monthly** button. The following screen appears: 
    ![Confirm VPC](img/confirmvpcnew.png)
+<<<<<<< Updated upstream
 If a discount code is available, you can select and apply it to avail the discount on your purchase.
    
+=======
+9. If any discount code is available, you can select and apply the discount.
+>>>>>>> Stashed changes
 10. Click the **Confirm** button. 
    
 Once your VPC is ready, you will be notified of this purchase on your email address on record. 

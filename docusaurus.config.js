@@ -2,9 +2,25 @@
 // `@type` JSDoc annotations allow editor autocompletion and type checking
 // (when paired with `@ts-check`).
 // There are various equivalent ways to declare your Docusaurus config.
-// See: https://docusaurus.io/docs/api/docusaurus-config
+// See: https://docusaurus.io
 
+import fs from 'fs';
 import {themes as prismThemes} from 'prism-react-renderer';
+
+// Load versions.json safely (defaults to [] before the first version is created)
+/** @type {string[]} */
+const versions = fs.existsSync('./versions.json')
+  ? JSON.parse(fs.readFileSync('./versions.json', 'utf8'))
+  : [];
+
+// Show 'Next (WIP)' in local dev (`npm start`) or when SHOW_NEXT=true; hide in production builds
+const showNext =
+  process.env.NODE_ENV !== 'production' || process.env.SHOW_NEXT === 'true';
+
+// Automatically enable the top-of-page "Version: x.x.x" badge for all released versions
+const versionConfigs = Object.fromEntries(
+  versions.map((version) => [version, {badge: true}]),
+);
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -13,7 +29,7 @@ const config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://docs.yntraacloud.ai',
+  url: 'https://yntraacloud.ai',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
@@ -34,193 +50,125 @@ const config = {
     locales: ['en'],
   },
 
-stylesheets: [
+  stylesheets: [
     {
-      href: 'https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap',
+      href: 'https://googleapis.com',
       rel: 'stylesheet',
     },
   ],
   
   presets: [
-  [
-    'classic',
-    {
-      docs: {
-        sidebarPath: require.resolve('./sidebars.js'),
+    [
+      'classic',
+      {
+        docs: {
+          sidebarPath: require.resolve('./sidebars.js'),
+          includeCurrentVersion: showNext,
+          versions: {
+            ...versionConfigs,
+            ...(showNext && {
+              current: {
+                label: 'Next (WIP)',
+                path: 'next',
+              },
+            }),
+          },
+        },
+        blog: {
+          showReadingTime: true,
+        },
+        theme: {
+          customCss: require.resolve('./src/css/custom.css'),
+        },
       },
-      blog: {
-        showReadingTime: true,
-      },
-      theme: {
-        customCss: require.resolve('./src/css/custom.css'),
-      },
-    },
+    ],
   ],
-],
 
-  
-plugins: [
-[
-require.resolve("@easyops-cn/docusaurus-search-local"),
-{
-	hashed: true,
-},
-],
-],
+  plugins: [
+    [
+      require.resolve("@easyops-cn/docusaurus-search-local"),
+      {
+        hashed: true,
+      },
+    ],
+  ],
 
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-		docs: {
-      sidebar: {
-        autoCollapseCategories: true,
-		hideable: true,
-
+      docs: {
+        sidebar: {
+          autoCollapseCategories: true,
+          hideable: true,
+        },
       },
-	 
-	  
-    },
       // Replace with your project's social card
       image: 'img/social-card.png',
       navbar: {
         title: '',
-		// hideOnScroll: true,
+        // hideOnScroll: true,
         logo: {
           alt: 'Yntraa Cloud',
           src: 'img/logo.svg',
-		  srcDark: 'img/logo.svg',
+          srcDark: 'img/logo.svg',
         },
         items: [
-		  
-	//	  {
-    //      type: 'dropdown',
-    //      label: 'APIs',
-    //      position: 'left', // Can be 'left' or 'right'
-    //      items: [
-    //        {
-    //          label: 'Management APIs',
-    //         to: '/docs/APIs/apioverview',
-    //        },
-    //        {
-    //          label: 'Global APIs',
-	//		  href: 'https://swagger.apiculus.io',
-    //        },
-    //      ],
-    //    },
-		   
-
-
-  // LEFT
-  {
-    type: 'docSidebar',
-    sidebarId: 'sidebar1',
-    position: 'left',
-    label: 'User Manual',
-  },
-  {
-    type: 'docSidebar',
-    sidebarId: 'sidebar2',
-    position: 'left',
-    label: 'FAQs',
-  },
-  {
-    type: 'docSidebar',
-    sidebarId: 'sidebar3',
-    position: 'left',
-    label: 'Knowledge Base',
-  },
-  {
-    type: 'docSidebar',
-    sidebarId: 'sidebar4',
-    position: 'left',
-    label: 'Release Notes',
-  },
-  
-  {
-	  type: 'dropdown',
-	  label: 'Resources',
-	  position: 'left', // Can be 'left' or 'right'
-	  items: [
-		{
-		 label: 'One Yotta User Guide',
-		 href: 'https://docs.yntraacloud.ai/PDFs/OneYottaUserGuide.pdf',
-		},            
-	  ],
-	},
-  
-{
-    href: 'https://portal.yntraacloud.ai',
-    label: 'Yntraa Cloud Platform',
-    position: 'right',
-    className: 'button button--primary',
-  },
-{ type: 'search', position: 'right' }, // KEEP RIGHT
-
-],
-},
-    /*  footer: {
-        style: 'dark',
-        links: [
+          // LEFT
           {
-            title: 'Docs',
+            type: 'docSidebar',
+            sidebarId: 'sidebar1',
+            position: 'left',
+            label: 'User Manual',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'sidebar2',
+            position: 'left',
+            label: 'FAQs',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'sidebar3',
+            position: 'left',
+            label: 'Knowledge Base',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'sidebar4',
+            position: 'left',
+            label: 'Release Notes',
+          },
+          {
+            type: 'html',
+            position: 'right',
+            className: 'navbar-ver-label',
+            value: 'Version',
+          },
+          {
+            type: 'docsVersionDropdown',
+            position: 'right',
+            className: 'navbar-ver-dropdown',
+          },
+          {
+            type: 'dropdown',
+            label: 'Resources',
+            position: 'left',
             items: [
               {
-                label: 'Service Providers',
-                to: '/docs/intro',
-              },
-			  			  {
-                label: 'Release Notes',
-                to: '/docs/category/release-notes',
-              },
-			  {
-                label: 'Subscribers',
-                to: '/docs/Subscribers/intro',
-              },
+                label: 'One Yotta User Guide',
+                href: 'https://yntraacloud.ai',
+              },            
             ],
           },
           {
-            title: 'Social',
-            items: [
-              {
-                label: 'LinkedIn',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              
-              {
-                label: 'Twitter',
-                href: 'https://twitter.com/docusaurus',
-              },
-            ],
+            href: 'https://yntraacloud.ai',
+            label: 'Yntraa Cloud Platform',
+            position: 'right',
+            className: 'button button--primary',
           },
-          {
-            title: 'More',
-            items: [
-              
-              {
-                label: 'GitHub',
-                href: 'https://github.com',
-              },
-            ],
-          },
+          { type: 'search', position: 'right' }, // KEEP RIGHT
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Apiculus, Inc.`,
       },
-	  */
-	  
-	  /* Algolia Search is here.
-	 
-	  
-	  algolia: {
-      appId: "LR4IO8TKPQ",
-      apiKey: "86496eb0535959e8d78cff40e68ba3b8",
-      indexName: "apiculus",
-      contextualSearch: true,
-      searchParameters: {
-      facetFilters: ["keywords"]
-      }
-    },
-	*/
-	
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
