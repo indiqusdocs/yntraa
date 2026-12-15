@@ -1,7 +1,7 @@
 ---
 sidebar_position: -2
 ---
-# Version 1.3.0.0
+# Release Notes
 ```
 Version: 1.3.0.0
 Date: 10.12.2026
