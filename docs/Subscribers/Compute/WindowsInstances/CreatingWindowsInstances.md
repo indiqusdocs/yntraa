@@ -10,7 +10,7 @@ To create a Windows instance, follow these steps:
 1. Navigate to the **Compute > Windows Instances**. The following screen appears: 
    ![Window Instance Created](img/windowinstancecreated.png)
 2. Click the **New Windows Instance** button. The following screen appears: 
-   ![Window Instance Creation](img/newwindowcreate1.png)
+   ![Window Instance Creation](img/windownewaz.png)
 3. Select Availability Zone.
 4. Select a network destination for your instance. Choose an existing VPC from the available options and select the appropriate network tier listed under network tier dropdown.
     :::note
@@ -20,10 +20,11 @@ To create a Windows instance, follow these steps:
    ![Windows Instance](img/wininstancethirdnew.png)
 6. Select a compute pack from the list.
 7. Select a **Root Disk** from the available options or choose **Custom Disk** to specify the required disk size, and then click **Select Pack**.
-   ![Cost Summary](img/summarynew.png)
+   ![Cost Summary](img/estimatecost.png)
 8. Select the **I have read and agreed to the End User License Agreement and Privacy Policy** option, and click **Buy Hourly** or **Buy Monthly** button. The following screen appears: 
    ![Confirm Purchase](img/winconfirmpurchase.png)
-9. Click the **Confirm** button.
+9. If a discount code is available, you can select and apply it to avail the discount on your purchase.
+10. Click the **Confirm** button.
 
 
 

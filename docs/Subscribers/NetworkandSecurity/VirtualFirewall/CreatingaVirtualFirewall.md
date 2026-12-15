@@ -11,7 +11,7 @@ Creating a virtual firewall allows you to deploy a firewall instance to secure a
    ![Virtual Firewall Lists](img/numberofvf.png)
 2. Click **New Virtual Firewall**. The following screen appears: 
    ![VF Configuration](img/vfconfigaz.png)
-   ![VF Detail](img/vfdetailsnewnew.png)
+   ![VF Detail](img/estimatecost.png)
 3. Select your Availability Zone.
 4. Select the virtual firewall provider from the dropdown.
 5. Choose the virtual firewall configuration from the list.
@@ -23,7 +23,8 @@ Creating a virtual firewall allows you to deploy a firewall instance to secure a
 	:::
 7.  Select the **I have read and agreed to the End User License Agreement and Privacy Policy** option, and click the **Buy Monthly** button. The following screen appears: 
    ![Confirm VF](img/confirmvfnew.png)
-8. Click the **Confirm** button.
+8. If a discount code is available, you can select and apply it to avail the discount on your purchase.
+9. Click the **Confirm** button.
 
 
 

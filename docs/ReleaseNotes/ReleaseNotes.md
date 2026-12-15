@@ -1,39 +1,36 @@
 ---
-sidebar_position: 1
+sidebar_position: -2
 ---
-# Release Notes
+# Version 1.3.0.0
 ```
-Version: 1.0.2.1
-Date: 23.11.2026
+Version: 1.3.0.0
+Date: 10.12.2026
 Type: Major
 ```
 
-## Summary
-You can now apply discount codes when you purchase a product on the Yntraa
-Cloud Portal. Select a code at checkout, see the discounted charge before you
-confirm, and your subscription is created at that price.
-   
-## What's new
+# Summary
 
-### Discount Codes at Purchase
+Yntraa Cloud now has a second availability zone, **India North**. When you provision a resource, you can choose to run it in India West or India North.
 
-- The purchase confirmation popup (for example, **Confirm Virtual Firewall Purchase?**) now lists the discount codes available to your account, with  the highest discount first.
-- Selecting a code updates the charge instantly, without reloading the page. **Confirm** is disabled until the new charge is shown.
-- You can switch codes, or select **No Discount** to return to the original charge. 
-- Only one code can be applied per purchase.
-- Codes are specific to your account. You only see codes created for you.
+## What's New
 
-### Codes Shown
+### India North Availability Zone
 
-A code appears in the dropdown only if it is assigned to your account, is active, and applies to the product you are purchasing (and to your selected configuration, region, and billing interval, where these are restricted). If no codes qualify, the popup shows "You don't have any discount codes available".
+India North is now live and available to all users.
 
+| Availability Zone | Status          |
+| ----------------- | --------------- |
+| India West        | Available       |   
+| India North       | Available (New) |   
+
+- Select the availability zone when you provision a resource. Each provisioning request runs in one zone, so to use both zones, create separate requests.
+- Place workloads closer to your end users, or spread them across zones for greater resilience.
+  
 ## Things to Know
-
-- If a selected code expires or is deactivated before you confirm, the purchase does not go through. You will see "This discount code is no longer valid. Please select another code or continue without a discount", and the list of codes is refreshed.
-- Selecting **Cancel** closes the popup without creating a subscription or using the code.
-- Purchasing without a code works as before, at the original charge. No action is required.
-
+- **No action is required**. Existing resources continue to run in their current availability zone.
+- India North is available for new provisioning requests from this release onward.  
+- The provisioning steps are otherwise unchanged.
+  
 ## Need Help?
-
-For questions about discount codes assigned to the user’s account, please contact the respective BU representative or the Yntraa Cloud support team.
-
+For questions about this release or help choosing an availability zone, contact the Yntraa Cloud support team.
+  
