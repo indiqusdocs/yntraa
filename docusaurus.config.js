@@ -156,7 +156,8 @@ const config = {
             items: [
               {
                 label: 'One Yotta User Guide',
-                href: 'https://yntraacloud.ai',
+                href: '/PDFs/OneYottaUserGuide.pdf',
+				target: '_blank',
               },            
             ],
           },
