@@ -4,71 +4,36 @@ sidebar_position: 1
 # Release Notes
 ```
 Version: 1.0.2.1
-Date: 01.10.2026
+Date: 23.11.2026
 Type: Major
 ```
 
-# Introduction
-We are excited to announce the general availability of Yntraa Cloud Platform, a modern cloud infrastructure platform designed to support enterprise applications, data platforms, and digital services.
+## Summary
+You can now apply discount codes when you purchase a product on the Yntraa
+Cloud Portal. Select a code at checkout, see the discounted charge before you
+confirm, and your subscription is created at that price.
+   
+## What's new
 
-This first release introduces a comprehensive set of foundational cloud services that enable organizations to provision, manage, and scale infrastructure resources on demand. The platform combines network and security, compute, storage, tools and utilities, and other core services into a unified environment, allowing teams to deploy workloads with greater flexibility, performance, and control.
+### Discount Codes at Purchase
 
-## Services Available in this Release
+- The purchase confirmation popup (for example, **Confirm Virtual Firewall Purchase?**) now lists the discount codes available to your account, with  the highest discount first.
+- Selecting a code updates the charge instantly, without reloading the page. **Confirm** is disabled until the new charge is shown.
+- You can switch codes, or select **No Discount** to return to the original charge. 
+- Only one code can be applied per purchase.
+- Codes are specific to your account. You only see codes created for you.
 
-### Network and Security Services
-Secure and manage cloud workloads with integrated networking and security services.
+### Codes Shown
 
-Key capabilities:
-- Virtual private networks (VPCs)
-- Subnet configuration and IP management
-- Load balancing for application traffic
-- Secure connectivity between cloud services
+A code appears in the dropdown only if it is assigned to your account, is active, and applies to the product you are purchasing (and to your selected configuration, region, and billing interval, where these are restricted). If no codes qualify, the popup shows "You don't have any discount codes available".
 
-### Compute Services
-Provision and manage virtual compute resources to run applications and services.
+## Things to Know
 
-Key capabilities:
-- Virtual machine provisioning
-- Flexible CPU and memory configurations
-- Rapid instance deployment
-- Lifecycle management for compute resources
-- Managed Compute
+- If a selected code expires or is deactivated before you confirm, the purchase does not go through. You will see "This discount code is no longer valid. Please select another code or continue without a discount", and the list of codes is refreshed.
+- Selecting **Cancel** closes the popup without creating a subscription or using the code.
+- Purchasing without a code works as before, at the original charge. No action is required.
 
-### Storage Services
-Store and manage data using scalable and highly available storage services.
+## Need Help?
 
-Key capabilities:
-- Block Volumes for compute workloads
-- Object storage for unstructured data
-- Persistent storage volumes
-- Scalable storage capacity
+For questions about discount codes assigned to the user’s account, please contact the respective BU representative or the Yntraa Cloud support team.
 
-### A Gist of the Services
-Access a comprehensive suite of cloud services to build, manage, and secure applications and infrastructure.
-
-Key capabilities:
-- Compute
-- Managed Database as a Service
-- Storage as a Service
-- Backup and Recovery Service
-- DevOps as a Service
-- Messaging Services
-  
-## Full List of Services
-
-| Network and Security    | Compute              | Storage               | Miscellaneous  | Tools and Utilities|                    
-|-------------------------|----------------------|-----------------------|----------------|--------------------|
-| Virtual Private Clouds  | Windows Instances    | Block Volumes         | Other Services | SSH Key Pairs      |                             
-| NAT Gateways            | RHEL Instances       | Object Storage Buckets|                | My Images          |                                                   
-| L2 Networks             | Other Linux Instances|                       |                | Restore Points     |                                 
-| Virtual Firewalls       | Managed Kubernetes   |                       |                | VPN Gateways       |                                           
-| Load Balancers          | Autoscale Groups     |                       |                |                    |                                                                          
-
-## Accessing the Platform
-Users can interact with the platform using:
-- Web-based management console
-- Command-line tools for operational management
-## Availability
-Yntraa Cloud Platform Version 1.0.0.0 is now available to customers.
-## What’s Next
-Future releases expand platform capabilities with additional managed services, enhanced automation, and expanded networking and security features.
