@@ -61,12 +61,6 @@ const ResourceList = [
     link: '/docs/Knowledgebase/IPv4Networking',
     description: 'Explore in-depth articles.',
   },
-  {
-    title: 'Release Notes',
-    icon: <FaClipboardList style={iconStyle} />,
-    link: '/docs/ReleaseNotes/Ver1000',
-    description: 'Stay updated with our latest releases.',
-  },
 ];
 
 function Feature({ title, description, link, icon }) {

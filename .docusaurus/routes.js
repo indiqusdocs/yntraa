@@ -84,15 +84,1935 @@ export default [
   },
   {
     path: '/docs',
-    component: ComponentCreator('/docs', 'e92'),
+    component: ComponentCreator('/docs', 'dbd'),
     routes: [
       {
+        path: '/docs/1.0.0.0',
+        component: ComponentCreator('/docs/1.0.0.0', '3e5'),
+        routes: [
+          {
+            path: '/docs/1.0.0.0',
+            component: ComponentCreator('/docs/1.0.0.0', 'ba3'),
+            routes: [
+              {
+                path: '/docs/1.0.0.0/category/account-centre',
+                component: ComponentCreator('/docs/1.0.0.0/category/account-centre', '0b4'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/autoscale',
+                component: ComponentCreator('/docs/1.0.0.0/category/autoscale', 'd93'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/block-volumes',
+                component: ComponentCreator('/docs/1.0.0.0/category/block-volumes', '6f1'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/cloud-assure-services',
+                component: ComponentCreator('/docs/1.0.0.0/category/cloud-assure-services', '080'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/category/compute',
+                component: ComponentCreator('/docs/1.0.0.0/category/compute', '36a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/l2-networks',
+                component: ComponentCreator('/docs/1.0.0.0/category/l2-networks', '04f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/load-balancer-instances',
+                component: ComponentCreator('/docs/1.0.0.0/category/load-balancer-instances', '109'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/managed-kubernetes',
+                component: ComponentCreator('/docs/1.0.0.0/category/managed-kubernetes', 'baf'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/managed-solutions',
+                component: ComponentCreator('/docs/1.0.0.0/category/managed-solutions', 'ec4'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/category/nat-gateways',
+                component: ComponentCreator('/docs/1.0.0.0/category/nat-gateways', '8c5'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/network-and-security',
+                component: ComponentCreator('/docs/1.0.0.0/category/network-and-security', '150'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/object-storage-buckets',
+                component: ComponentCreator('/docs/1.0.0.0/category/object-storage-buckets', '9f4'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/other-linux-instances',
+                component: ComponentCreator('/docs/1.0.0.0/category/other-linux-instances', '772'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/other-services',
+                component: ComponentCreator('/docs/1.0.0.0/category/other-services', '654'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/other-services-1',
+                component: ComponentCreator('/docs/1.0.0.0/category/other-services-1', 'f1b'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/category/rhel-instances',
+                component: ComponentCreator('/docs/1.0.0.0/category/rhel-instances', '1c9'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/storage',
+                component: ComponentCreator('/docs/1.0.0.0/category/storage', '811'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/storage-as-a-service',
+                component: ComponentCreator('/docs/1.0.0.0/category/storage-as-a-service', '2dd'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/category/tools-and-utilities',
+                component: ComponentCreator('/docs/1.0.0.0/category/tools-and-utilities', '93e'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/virtual-firewalls',
+                component: ComponentCreator('/docs/1.0.0.0/category/virtual-firewalls', '8c3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/virtual-private-clouds',
+                component: ComponentCreator('/docs/1.0.0.0/category/virtual-private-clouds', 'ac6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/category/windows-instances',
+                component: ComponentCreator('/docs/1.0.0.0/category/windows-instances', 'd1b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/', 'b08'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/ManagedSolutions/ManagedDatabases',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/ManagedSolutions/ManagedDatabases', '27a'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/ManagedSolutions/ResiliencyAssuranceService',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/ManagedSolutions/ResiliencyAssuranceService', '819'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory', '1cc'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/CloudAssure',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/CloudAssure', 'b07'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/MigrationAssist',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/MigrationAssist', 'fff'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/ProfessionalService',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/ProfessionalService', 'ac8'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/Other Services/StorageasaService/File Storage',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/Other Services/StorageasaService/File Storage', '570'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/FAQs/Other Services/StorageasaService/ObjectStorage',
+                component: ComponentCreator('/docs/1.0.0.0/FAQs/Other Services/StorageasaService/ObjectStorage', '002'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.0.0/Knowledgebase/DifferenceBetweenL2NetworksandVPC',
+                component: ComponentCreator('/docs/1.0.0.0/Knowledgebase/DifferenceBetweenL2NetworksandVPC', '744'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.0.0/Knowledgebase/IPv4Networking',
+                component: ComponentCreator('/docs/1.0.0.0/Knowledgebase/IPv4Networking', 'ac1'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.0.0/Knowledgebase/WhatisaVirtualFirewallintheCloud',
+                component: ComponentCreator('/docs/1.0.0.0/Knowledgebase/WhatisaVirtualFirewallintheCloud', '495'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.0.0/Knowledgebase/WhatisaVPC',
+                component: ComponentCreator('/docs/1.0.0.0/Knowledgebase/WhatisaVPC', 'f0c'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.0.0/Knowledgebase/WhatisInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Knowledgebase/WhatisInstances', '530'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.0.0/Knowledgebase/WhatisIPAddressSubnetTierandCIDR',
+                component: ComponentCreator('/docs/1.0.0.0/Knowledgebase/WhatisIPAddressSubnetTierandCIDR', '8f3'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.0.0/Knowledgebase/WorkingwithVPNConnectionsinaVPC',
+                component: ComponentCreator('/docs/1.0.0.0/Knowledgebase/WorkingwithVPNConnectionsinaVPC', '214'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.0.0/ReleaseNotes/',
+                component: ComponentCreator('/docs/1.0.0.0/ReleaseNotes/', 'd73'),
+                exact: true,
+                sidebar: "sidebar4"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/AccountCentre/AccountProfile',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/AccountCentre/AccountProfile', '978'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/AccountCentre/AddingCreditPoints',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/AccountCentre/AddingCreditPoints', 'c23'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/AccountCentre/SubscriptionsandServices',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/AccountCentre/SubscriptionsandServices', 'c50'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/AccountCentre/UnbilledCharges',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/AccountCentre/UnbilledCharges', 'd91'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/AccountCentre/UsageFeed',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/AccountCentre/UsageFeed', 'f44'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/AccountCentre/ViewingServiceBalanceDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/AccountCentre/ViewingServiceBalanceDetails', 'a66'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/AddingTeamMembers',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/AddingTeamMembers', '6c4'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups', '829'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/Autoscale/Modifying Configurations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/Autoscale/Modifying Configurations', 'f41'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups', '8a0'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine', '36d'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard', 'eb4'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD', '89a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster', '47f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster', '45c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana', '3fe'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard', '690'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations', 'bc4'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules', 'f40'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters', '435'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster', 'd02'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails', 'd78'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters', 'e55'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance', '349'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances', 'cb0'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts', '1b3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints', 'd7c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations', 'fc1'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks', '058'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingVolume', '14b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances', 'c0f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances', '2ac'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs', '84a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances', 'dac'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation', 'c11'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance', 'eaa'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/CreatingRHELInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/CreatingRHELInstances', '562'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingAlerts', '3ad'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints', '733'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingNetworks', '8de'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations', 'ea7'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingVolume', 'dfd'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances', '042'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances', '386'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingGraphs', 'e93'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingRHELInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingRHELInstances', '381'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingUtilisation', '10e'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances', '7f7'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points', '243'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingAlerts', '87f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingNetworks', 'c4c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingVolume', 'eda'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations', '838'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances', '568'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances', '69f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingGraphs', 'bac'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingUtilisation', '2e6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances', '569'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/GettingStartedonYntraaCloud',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/GettingStartedonYntraaCloud', '936'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/intro',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/intro', 'b65'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks', '1db'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations', '61f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks', 'bf0'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel', 'da6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance', '051'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint', '32f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations', '871'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks', '799'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance', '8cb'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails', '9b9'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances', 'a27'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses', '1dc'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations', 'ec8'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway', '37c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails', 'cd3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances', '072'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways', '492'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall', 'd71'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts', 'db3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations', 'fa7'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints', '7a6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume', '453'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement', 'b7d'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall', 'a39'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs', 'aff'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation', '6f3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails', 'b34'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls', '613'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules', '047'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC', 'ca2'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers', '505'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList', '0eb'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances', 'b57'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations', '464'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC', '098'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails', 'b58'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs', '121'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Other Services/ServicesOffered',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Other Services/ServicesOffered', 'f7a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Other Services/SubscribingtoaService',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Other Services/SubscribingtoaService', 'f99'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/SigningIn',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/SigningIn', 'df2'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/SigningUp',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/SigningUp', '9b8'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingDataDisk',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingDataDisk', '2f0'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume', 'd62'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules', 'bff'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ManagingOperations',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ManagingOperations', '3bc'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume', '3a6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails', '79f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes', '375'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket', '9a5'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage', 'cc4'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket', '637'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList', '71a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket', 'c92'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails', 'c3b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/SystemRequirements',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/SystemRequirements', 'bfd'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/ToolsandUtilities/AddingVPNGateways',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/ToolsandUtilities/AddingVPNGateways', '241'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages', 'dca'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints', '206'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs',
+                component: ComponentCreator('/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs', '6c8'),
+                exact: true,
+                sidebar: "sidebar1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        path: '/docs/1.0.2.1',
+        component: ComponentCreator('/docs/1.0.2.1', 'd26'),
+        routes: [
+          {
+            path: '/docs/1.0.2.1',
+            component: ComponentCreator('/docs/1.0.2.1', 'aa9'),
+            routes: [
+              {
+                path: '/docs/1.0.2.1/category/account-centre',
+                component: ComponentCreator('/docs/1.0.2.1/category/account-centre', 'd7a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/autoscale',
+                component: ComponentCreator('/docs/1.0.2.1/category/autoscale', '3ef'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/block-volumes',
+                component: ComponentCreator('/docs/1.0.2.1/category/block-volumes', '05d'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/cloud-assure-services',
+                component: ComponentCreator('/docs/1.0.2.1/category/cloud-assure-services', '526'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/category/compute',
+                component: ComponentCreator('/docs/1.0.2.1/category/compute', '9ec'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/l2-networks',
+                component: ComponentCreator('/docs/1.0.2.1/category/l2-networks', '61c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/load-balancer-instances',
+                component: ComponentCreator('/docs/1.0.2.1/category/load-balancer-instances', '7e3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/managed-kubernetes',
+                component: ComponentCreator('/docs/1.0.2.1/category/managed-kubernetes', '6fc'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/managed-solutions',
+                component: ComponentCreator('/docs/1.0.2.1/category/managed-solutions', '376'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/category/nat-gateways',
+                component: ComponentCreator('/docs/1.0.2.1/category/nat-gateways', 'd2c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/network-and-security',
+                component: ComponentCreator('/docs/1.0.2.1/category/network-and-security', '8cb'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/object-storage-buckets',
+                component: ComponentCreator('/docs/1.0.2.1/category/object-storage-buckets', '27c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/other-linux-instances',
+                component: ComponentCreator('/docs/1.0.2.1/category/other-linux-instances', '6dc'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/other-services',
+                component: ComponentCreator('/docs/1.0.2.1/category/other-services', '046'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/other-services-1',
+                component: ComponentCreator('/docs/1.0.2.1/category/other-services-1', 'fb2'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/category/rhel-instances',
+                component: ComponentCreator('/docs/1.0.2.1/category/rhel-instances', '5e0'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/storage',
+                component: ComponentCreator('/docs/1.0.2.1/category/storage', 'b4b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/storage-as-a-service',
+                component: ComponentCreator('/docs/1.0.2.1/category/storage-as-a-service', '1b5'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/category/tools-and-utilities',
+                component: ComponentCreator('/docs/1.0.2.1/category/tools-and-utilities', '505'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/virtual-firewalls',
+                component: ComponentCreator('/docs/1.0.2.1/category/virtual-firewalls', '25a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/virtual-private-clouds',
+                component: ComponentCreator('/docs/1.0.2.1/category/virtual-private-clouds', '4ad'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/category/windows-instances',
+                component: ComponentCreator('/docs/1.0.2.1/category/windows-instances', '1a9'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/', 'aad'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/ManagedSolutions/ManagedDatabases',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/ManagedSolutions/ManagedDatabases', 'a2e'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/ManagedSolutions/ResiliencyAssuranceService',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/ManagedSolutions/ResiliencyAssuranceService', '1f0'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory', '1b0'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/CloudAssure',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/CloudAssure', '7bc'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/MigrationAssist',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/MigrationAssist', 'eac'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/ProfessionalService',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/ProfessionalService', '41d'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/Other Services/StorageasaService/File Storage',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/Other Services/StorageasaService/File Storage', '6f3'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/FAQs/Other Services/StorageasaService/ObjectStorage',
+                component: ComponentCreator('/docs/1.0.2.1/FAQs/Other Services/StorageasaService/ObjectStorage', '274'),
+                exact: true,
+                sidebar: "sidebar2"
+              },
+              {
+                path: '/docs/1.0.2.1/Knowledgebase/DifferenceBetweenL2NetworksandVPC',
+                component: ComponentCreator('/docs/1.0.2.1/Knowledgebase/DifferenceBetweenL2NetworksandVPC', '481'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.2.1/Knowledgebase/IPv4Networking',
+                component: ComponentCreator('/docs/1.0.2.1/Knowledgebase/IPv4Networking', '0e3'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.2.1/Knowledgebase/WhatisaVirtualFirewallintheCloud',
+                component: ComponentCreator('/docs/1.0.2.1/Knowledgebase/WhatisaVirtualFirewallintheCloud', 'ed0'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.2.1/Knowledgebase/WhatisaVPC',
+                component: ComponentCreator('/docs/1.0.2.1/Knowledgebase/WhatisaVPC', 'ea7'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.2.1/Knowledgebase/WhatisInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Knowledgebase/WhatisInstances', 'b07'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.2.1/Knowledgebase/WhatisIPAddressSubnetTierandCIDR',
+                component: ComponentCreator('/docs/1.0.2.1/Knowledgebase/WhatisIPAddressSubnetTierandCIDR', '2af'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.2.1/Knowledgebase/WorkingwithVPNConnectionsinaVPC',
+                component: ComponentCreator('/docs/1.0.2.1/Knowledgebase/WorkingwithVPNConnectionsinaVPC', 'f0b'),
+                exact: true,
+                sidebar: "sidebar3"
+              },
+              {
+                path: '/docs/1.0.2.1/ReleaseNotes/',
+                component: ComponentCreator('/docs/1.0.2.1/ReleaseNotes/', '9a6'),
+                exact: true,
+                sidebar: "sidebar4"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/AccountCentre/AccountProfile',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/AccountCentre/AccountProfile', 'ce5'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/AccountCentre/AddingCreditPoints',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/AccountCentre/AddingCreditPoints', 'c37'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/AccountCentre/SubscriptionsandServices',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/AccountCentre/SubscriptionsandServices', 'a5a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/AccountCentre/UnbilledCharges',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/AccountCentre/UnbilledCharges', '81b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/AccountCentre/UsageFeed',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/AccountCentre/UsageFeed', 'a84'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/AccountCentre/ViewingServiceBalanceDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/AccountCentre/ViewingServiceBalanceDetails', '562'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/AddingTeamMembers',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/AddingTeamMembers', 'bb3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups', 'b48'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/Autoscale/Modifying Configurations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/Autoscale/Modifying Configurations', 'ddf'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups', 'bd5'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine', 'bbd'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard', '44c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD', '4cb'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster', 'cd6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster', 'ea4'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana', '806'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard', 'b4b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations', 'c97'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules', '874'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters', 'ac5'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster', '533'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails', 'afc'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters', '1c7'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance', 'fe8'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances', '459'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts', '3c7'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints', '297'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations', '243'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks', 'c7c'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingVolume', 'ae7'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances', '288'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances', 'f81'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs', '238'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances', '08f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation', 'e0b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance', '89f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/CreatingRHELInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/CreatingRHELInstances', 'ba1'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingAlerts', 'f9b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints', '8f7'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingNetworks', '6cb'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations', 'e26'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingVolume', '742'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances', '870'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances', '436'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingGraphs', '399'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingRHELInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingRHELInstances', 'f33'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingUtilisation', 'b5b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances', '151'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points', 'd19'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingAlerts', '307'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingNetworks', 'cd9'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingVolume', '4b1'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations', 'd0b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances', '58b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances', '1b6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingGraphs', '928'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingUtilisation', '449'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances', '814'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/GettingStartedonYntraaCloud',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/GettingStartedonYntraaCloud', '33b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/intro',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/intro', '761'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks', '63e'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations', 'ad2'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks', '4d6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel', 'e42'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance', 'de3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint', '53d'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations', 'bfd'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks', '66b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance', 'dee'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails', '31b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances', '25d'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses', '017'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations', '8b0'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway', '11a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails', 'a17'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances', 'db6'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways', 'd55'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall', '127'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts', 'e12'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations', '5db'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints', '3e3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume', 'ac1'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement', '6d1'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall', 'ad1'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs', 'bfd'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation', '0e5'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails', '5b3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls', '2ee'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules', '62b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC', 'e4f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers', 'da3'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList', 'a91'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances', '594'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations', 'd0b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC', '854'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails', '311'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs', 'ddc'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Other Services/ServicesOffered',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Other Services/ServicesOffered', '735'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Other Services/SubscribingtoaService',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Other Services/SubscribingtoaService', '341'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/SigningIn',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/SigningIn', 'eea'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/SigningUp',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/SigningUp', '285'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDataDisk',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDataDisk', '9da'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume', '5d9'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules', '910'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ManagingOperations',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ManagingOperations', '340'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume', 'cca'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails', '66a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes', '08f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket', '478'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage', 'e34'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket', '48a'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList', '6ce'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket', '362'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails', '88f'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/SystemRequirements',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/SystemRequirements', '146'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/ToolsandUtilities/AddingVPNGateways',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/ToolsandUtilities/AddingVPNGateways', '397'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages', '75b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints', 'a9b'),
+                exact: true,
+                sidebar: "sidebar1"
+              },
+              {
+                path: '/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs',
+                component: ComponentCreator('/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs', '499'),
+                exact: true,
+                sidebar: "sidebar1"
+              }
+            ]
+          }
+        ]
+      },
+      {
         path: '/docs',
-        component: ComponentCreator('/docs', 'b22'),
+        component: ComponentCreator('/docs', '401'),
         routes: [
           {
             path: '/docs',
-            component: ComponentCreator('/docs', '003'),
+            component: ComponentCreator('/docs', '0f2'),
             routes: [
               {
                 path: '/docs/category/account-centre',
@@ -228,817 +2148,817 @@ export default [
               },
               {
                 path: '/docs/FAQs/',
-                component: ComponentCreator('/docs/FAQs/', '44a'),
+                component: ComponentCreator('/docs/FAQs/', 'a03'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/ManagedSolutions/ManagedDatabases',
-                component: ComponentCreator('/docs/FAQs/ManagedSolutions/ManagedDatabases', '1ec'),
+                component: ComponentCreator('/docs/FAQs/ManagedSolutions/ManagedDatabases', 'efc'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/ManagedSolutions/ResiliencyAssuranceService',
-                component: ComponentCreator('/docs/FAQs/ManagedSolutions/ResiliencyAssuranceService', 'c33'),
+                component: ComponentCreator('/docs/FAQs/ManagedSolutions/ResiliencyAssuranceService', '98d'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory',
-                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory', '602'),
+                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory', '180'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/Other Services/CloudAssureServices/CloudAssure',
-                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/CloudAssure', '489'),
+                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/CloudAssure', 'e2f'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/Other Services/CloudAssureServices/MigrationAssist',
-                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/MigrationAssist', 'ccc'),
+                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/MigrationAssist', 'dad'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/Other Services/CloudAssureServices/ProfessionalService',
-                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/ProfessionalService', '119'),
+                component: ComponentCreator('/docs/FAQs/Other Services/CloudAssureServices/ProfessionalService', '4cd'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/Other Services/StorageasaService/File Storage',
-                component: ComponentCreator('/docs/FAQs/Other Services/StorageasaService/File Storage', '17d'),
+                component: ComponentCreator('/docs/FAQs/Other Services/StorageasaService/File Storage', '4fc'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/FAQs/Other Services/StorageasaService/ObjectStorage',
-                component: ComponentCreator('/docs/FAQs/Other Services/StorageasaService/ObjectStorage', '9f5'),
+                component: ComponentCreator('/docs/FAQs/Other Services/StorageasaService/ObjectStorage', 'a9c'),
                 exact: true,
                 sidebar: "sidebar2"
               },
               {
                 path: '/docs/Knowledgebase/DifferenceBetweenL2NetworksandVPC',
-                component: ComponentCreator('/docs/Knowledgebase/DifferenceBetweenL2NetworksandVPC', '755'),
+                component: ComponentCreator('/docs/Knowledgebase/DifferenceBetweenL2NetworksandVPC', '67f'),
                 exact: true,
                 sidebar: "sidebar3"
               },
               {
                 path: '/docs/Knowledgebase/IPv4Networking',
-                component: ComponentCreator('/docs/Knowledgebase/IPv4Networking', 'f85'),
+                component: ComponentCreator('/docs/Knowledgebase/IPv4Networking', 'e4c'),
                 exact: true,
                 sidebar: "sidebar3"
               },
               {
                 path: '/docs/Knowledgebase/WhatisaVirtualFirewallintheCloud',
-                component: ComponentCreator('/docs/Knowledgebase/WhatisaVirtualFirewallintheCloud', '3e1'),
+                component: ComponentCreator('/docs/Knowledgebase/WhatisaVirtualFirewallintheCloud', 'ec8'),
                 exact: true,
                 sidebar: "sidebar3"
               },
               {
                 path: '/docs/Knowledgebase/WhatisaVPC',
-                component: ComponentCreator('/docs/Knowledgebase/WhatisaVPC', '467'),
+                component: ComponentCreator('/docs/Knowledgebase/WhatisaVPC', 'fb5'),
                 exact: true,
                 sidebar: "sidebar3"
               },
               {
                 path: '/docs/Knowledgebase/WhatisInstances',
-                component: ComponentCreator('/docs/Knowledgebase/WhatisInstances', 'ed1'),
+                component: ComponentCreator('/docs/Knowledgebase/WhatisInstances', '456'),
                 exact: true,
                 sidebar: "sidebar3"
               },
               {
                 path: '/docs/Knowledgebase/WhatisIPAddressSubnetTierandCIDR',
-                component: ComponentCreator('/docs/Knowledgebase/WhatisIPAddressSubnetTierandCIDR', '182'),
+                component: ComponentCreator('/docs/Knowledgebase/WhatisIPAddressSubnetTierandCIDR', 'e53'),
                 exact: true,
                 sidebar: "sidebar3"
               },
               {
                 path: '/docs/Knowledgebase/WorkingwithVPNConnectionsinaVPC',
-                component: ComponentCreator('/docs/Knowledgebase/WorkingwithVPNConnectionsinaVPC', '62d'),
+                component: ComponentCreator('/docs/Knowledgebase/WorkingwithVPNConnectionsinaVPC', 'e14'),
                 exact: true,
                 sidebar: "sidebar3"
               },
               {
-                path: '/docs/ReleaseNotes/Ver1000',
-                component: ComponentCreator('/docs/ReleaseNotes/Ver1000', 'db9'),
+                path: '/docs/ReleaseNotes/',
+                component: ComponentCreator('/docs/ReleaseNotes/', '9c1'),
                 exact: true,
                 sidebar: "sidebar4"
               },
               {
                 path: '/docs/Subscribers/AccountCentre/AccountProfile',
-                component: ComponentCreator('/docs/Subscribers/AccountCentre/AccountProfile', '516'),
+                component: ComponentCreator('/docs/Subscribers/AccountCentre/AccountProfile', 'f3d'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/AccountCentre/AddingCreditPoints',
-                component: ComponentCreator('/docs/Subscribers/AccountCentre/AddingCreditPoints', '9a4'),
+                component: ComponentCreator('/docs/Subscribers/AccountCentre/AddingCreditPoints', '95a'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/AccountCentre/SubscriptionsandServices',
-                component: ComponentCreator('/docs/Subscribers/AccountCentre/SubscriptionsandServices', '4c9'),
+                component: ComponentCreator('/docs/Subscribers/AccountCentre/SubscriptionsandServices', '548'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/AccountCentre/UnbilledCharges',
-                component: ComponentCreator('/docs/Subscribers/AccountCentre/UnbilledCharges', 'aa3'),
+                component: ComponentCreator('/docs/Subscribers/AccountCentre/UnbilledCharges', '70d'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/AccountCentre/UsageFeed',
-                component: ComponentCreator('/docs/Subscribers/AccountCentre/UsageFeed', 'c2b'),
+                component: ComponentCreator('/docs/Subscribers/AccountCentre/UsageFeed', '370'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/AccountCentre/ViewingServiceBalanceDetails',
-                component: ComponentCreator('/docs/Subscribers/AccountCentre/ViewingServiceBalanceDetails', '4d9'),
+                component: ComponentCreator('/docs/Subscribers/AccountCentre/ViewingServiceBalanceDetails', '41b'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/AddingTeamMembers',
-                component: ComponentCreator('/docs/Subscribers/AddingTeamMembers', 'e6b'),
+                component: ComponentCreator('/docs/Subscribers/AddingTeamMembers', '28f'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups',
-                component: ComponentCreator('/docs/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups', '98d'),
+                component: ComponentCreator('/docs/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups', '7a4'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/Autoscale/Modifying Configurations',
-                component: ComponentCreator('/docs/Subscribers/Compute/Autoscale/Modifying Configurations', '85a'),
+                component: ComponentCreator('/docs/Subscribers/Compute/Autoscale/Modifying Configurations', 'f66'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups',
-                component: ComponentCreator('/docs/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups', '9d2'),
+                component: ComponentCreator('/docs/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups', '436'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine', '29d'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine', '5bb'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard', '5d1'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard', 'dc0'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD', '224'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD', '984'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster', 'dbf'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster', '6fc'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster', 'e31'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster', '614'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana', '743'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana', '6d1'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard', 'f4a'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard', '835'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations', '993'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations', '886'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules', '25e'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules', '232'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters', '318'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters', '2c1'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster', '0aa'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster', '5a8'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails', '489'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails', '2cd'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters',
-                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters', '465'),
+                component: ComponentCreator('/docs/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters', '5c8'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance', 'b0b'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance', '188'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances', '261'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances', 'c2a'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts', '4ca'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts', '7c2'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints', '35f'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints', '5a7'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations', '4a8'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations', '367'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks', '2e9'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks', '767'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ManagingVolume',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingVolume', 'bd3'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ManagingVolume', '300'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances', '953'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances', '6a4'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances', 'b78'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances', '674'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs', 'f90'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs', '1b8'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances', '494'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances', 'b1a'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation',
-                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation', '96d'),
+                component: ComponentCreator('/docs/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation', '849'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance', '363'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance', '5f8'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/CreatingRHELInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/CreatingRHELInstances', 'b48'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/CreatingRHELInstances', 'cbe'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ManagingAlerts',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingAlerts', '02f'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingAlerts', '48c'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints', '221'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints', 'b30'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ManagingNetworks',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingNetworks', '96c'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingNetworks', 'a00'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations', '045'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations', 'e76'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ManagingVolume',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingVolume', '710'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ManagingVolume', 'b4a'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances', '36f'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances', 'b38'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances', '0c1'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances', '4aa'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ViewingGraphs',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingGraphs', 'a01'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingGraphs', '358'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ViewingRHELInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingRHELInstances', 'ce6'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingRHELInstances', '4ea'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/RHELInstances/ViewingUtilisation',
-                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingUtilisation', 'c81'),
+                component: ComponentCreator('/docs/Subscribers/Compute/RHELInstances/ViewingUtilisation', 'b0c'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances', 'efe'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances', '87c'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points', 'd18'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points', 'ae5'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ManagingAlerts',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingAlerts', '06d'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingAlerts', '2b9'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ManagingNetworks',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingNetworks', '08d'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingNetworks', 'f2b'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ManagingVolume',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingVolume', '326'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingVolume', '748'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations', '4d1'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations', '5d2'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances', 'd79'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances', 'd53'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances', '387'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances', 'e95'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ViewingGraphs',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingGraphs', 'a7c'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingGraphs', '56c'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ViewingUtilisation',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingUtilisation', 'b78'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingUtilisation', '75d'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances',
-                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances', 'ee5'),
+                component: ComponentCreator('/docs/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances', '9cd'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/GettingStartedonYntraaCloud',
-                component: ComponentCreator('/docs/Subscribers/GettingStartedonYntraaCloud', '4a5'),
+                component: ComponentCreator('/docs/Subscribers/GettingStartedonYntraaCloud', '846'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/intro',
-                component: ComponentCreator('/docs/Subscribers/intro', 'b36'),
+                component: ComponentCreator('/docs/Subscribers/intro', 'ec3'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks', '2db'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks', '7d9'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations', '504'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations', '1b0'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks', '19f'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks', 'a96'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel', '358'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel', '92e'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance', '517'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance', '33a'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint', '1b3'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint', 'b6a'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations', '370'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations', '4a7'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks', 'e69'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks', 'e09'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance', '02c'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance', '2ea'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails', '922'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails', '2e3'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances', 'caa'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances', '1d8'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses', '658'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses', 'aec'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations', '41c'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations', 'a86'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway', '8df'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway', '9b9'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails', 'd0f'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails', '4e1'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances', '8c0'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances', 'c47'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways', 'd45'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways', '4e7'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall', '484'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall', 'ee7'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts', '589'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts', 'e06'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations', '842'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations', '10e'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints', 'c5c'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints', 'b91'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume', '76e'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume', 'f1e'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement', '017'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement', 'ec5'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall', '202'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall', '6c8'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs', '3e4'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs', 'f4f'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation', '969'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation', 'dc4'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails', '54e'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails', '802'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls', 'a0a'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls', '4e9'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules', '79c'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules', 'f50'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC', '887'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC', '28d'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers', 'ded'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers', '027'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList', '857'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList', '78c'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances', '6d9'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances', '2e8'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations', 'f75'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations', '023'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC', 'a1a'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC', '907'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails', 'b1d'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails', '00a'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs',
-                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs', '318'),
+                component: ComponentCreator('/docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs', 'aef'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Other Services/ServicesOffered',
-                component: ComponentCreator('/docs/Subscribers/Other Services/ServicesOffered', 'b02'),
+                component: ComponentCreator('/docs/Subscribers/Other Services/ServicesOffered', '272'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Other Services/SubscribingtoaService',
-                component: ComponentCreator('/docs/Subscribers/Other Services/SubscribingtoaService', '62f'),
+                component: ComponentCreator('/docs/Subscribers/Other Services/SubscribingtoaService', '6c0'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/SigningIn',
-                component: ComponentCreator('/docs/Subscribers/SigningIn', '122'),
+                component: ComponentCreator('/docs/Subscribers/SigningIn', '270'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/SigningUp',
-                component: ComponentCreator('/docs/Subscribers/SigningUp', 'cb7'),
+                component: ComponentCreator('/docs/Subscribers/SigningUp', 'a8e'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/BlockVolumes/CreatingDataDisk',
-                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/CreatingDataDisk', '64e'),
+                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/CreatingDataDisk', 'ca2'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume',
-                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume', 'f72'),
+                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume', '327'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules',
-                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules', '3fe'),
+                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules', 'deb'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/BlockVolumes/ManagingOperations',
-                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ManagingOperations', '622'),
+                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ManagingOperations', '1da'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume',
-                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume', 'd43'),
+                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume', '302'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails',
-                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails', '33c'),
+                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails', '235'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes',
-                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes', 'dd6'),
+                component: ComponentCreator('/docs/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes', '660'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket',
-                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket', 'e15'),
+                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket', '3fa'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage',
-                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage', 'a37'),
+                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage', 'e70'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket',
-                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket', '21d'),
+                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket', '189'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList',
-                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList', '5ae'),
+                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList', 'a3b'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket',
-                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket', '9fb'),
+                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket', 'b8f'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails',
-                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails', 'd11'),
+                component: ComponentCreator('/docs/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails', '5dd'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/SystemRequirements',
-                component: ComponentCreator('/docs/Subscribers/SystemRequirements', '4d4'),
+                component: ComponentCreator('/docs/Subscribers/SystemRequirements', '4c4'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/ToolsandUtilities/AddingVPNGateways',
-                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/AddingVPNGateways', '549'),
+                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/AddingVPNGateways', 'e5f'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages',
-                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages', 'c14'),
+                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages', '8d5'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints',
-                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints', '188'),
+                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints', 'f21'),
                 exact: true,
                 sidebar: "sidebar1"
               },
               {
                 path: '/docs/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs',
-                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs', '55e'),
+                component: ComponentCreator('/docs/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs', '3b0'),
                 exact: true,
                 sidebar: "sidebar1"
               }

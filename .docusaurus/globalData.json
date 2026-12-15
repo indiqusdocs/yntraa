@@ -4,8 +4,8 @@
       "path": "/docs",
       "versions": [
         {
-          "name": "current",
-          "label": "Next",
+          "name": "1.3.0.0",
+          "label": "1.3.0.0",
           "isLast": true,
           "path": "/docs",
           "mainDocId": "Subscribers/intro",
@@ -91,8 +91,8 @@
               "sidebar": "sidebar3"
             },
             {
-              "id": "ReleaseNotes/Ver1000",
-              "path": "/docs/ReleaseNotes/Ver1000",
+              "id": "ReleaseNotes/ReleaseNotes",
+              "path": "/docs/ReleaseNotes/",
               "sidebar": "sidebar4"
             },
             {
@@ -823,8 +823,1660 @@
             },
             "sidebar4": {
               "link": {
-                "path": "/docs/ReleaseNotes/Ver1000",
-                "label": "ReleaseNotes/Ver1000"
+                "path": "/docs/ReleaseNotes/",
+                "label": "ReleaseNotes/ReleaseNotes"
+              }
+            }
+          }
+        },
+        {
+          "name": "1.0.2.1",
+          "label": "1.0.2.1",
+          "isLast": false,
+          "path": "/docs/1.0.2.1",
+          "mainDocId": "Subscribers/intro",
+          "docs": [
+            {
+              "id": "FAQs/FAQs",
+              "path": "/docs/1.0.2.1/FAQs/",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/ManagedSolutions/ManagedDatabases",
+              "path": "/docs/1.0.2.1/FAQs/ManagedSolutions/ManagedDatabases",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/ManagedSolutions/ResiliencyAssuranceService",
+              "path": "/docs/1.0.2.1/FAQs/ManagedSolutions/ResiliencyAssuranceService",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory",
+              "path": "/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/CloudAssure",
+              "path": "/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/CloudAssure",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/MigrationAssist",
+              "path": "/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/MigrationAssist",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/ProfessionalService",
+              "path": "/docs/1.0.2.1/FAQs/Other Services/CloudAssureServices/ProfessionalService",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/StorageasaService/File Storage",
+              "path": "/docs/1.0.2.1/FAQs/Other Services/StorageasaService/File Storage",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/StorageasaService/ObjectStorage",
+              "path": "/docs/1.0.2.1/FAQs/Other Services/StorageasaService/ObjectStorage",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "Knowledgebase/DifferenceBetweenL2NetworksandVPC",
+              "path": "/docs/1.0.2.1/Knowledgebase/DifferenceBetweenL2NetworksandVPC",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/IPv4Networking",
+              "path": "/docs/1.0.2.1/Knowledgebase/IPv4Networking",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisaVirtualFirewallintheCloud",
+              "path": "/docs/1.0.2.1/Knowledgebase/WhatisaVirtualFirewallintheCloud",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisaVPC",
+              "path": "/docs/1.0.2.1/Knowledgebase/WhatisaVPC",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisInstances",
+              "path": "/docs/1.0.2.1/Knowledgebase/WhatisInstances",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisIPAddressSubnetTierandCIDR",
+              "path": "/docs/1.0.2.1/Knowledgebase/WhatisIPAddressSubnetTierandCIDR",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WorkingwithVPNConnectionsinaVPC",
+              "path": "/docs/1.0.2.1/Knowledgebase/WorkingwithVPNConnectionsinaVPC",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "ReleaseNotes/ReleaseNotes",
+              "path": "/docs/1.0.2.1/ReleaseNotes/",
+              "sidebar": "sidebar4"
+            },
+            {
+              "id": "Subscribers/AccountCentre/AccountProfile",
+              "path": "/docs/1.0.2.1/Subscribers/AccountCentre/AccountProfile",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/AddingCreditPoints",
+              "path": "/docs/1.0.2.1/Subscribers/AccountCentre/AddingCreditPoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/SubscriptionsandServices",
+              "path": "/docs/1.0.2.1/Subscribers/AccountCentre/SubscriptionsandServices",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/UnbilledCharges",
+              "path": "/docs/1.0.2.1/Subscribers/AccountCentre/UnbilledCharges",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/UsageFeed",
+              "path": "/docs/1.0.2.1/Subscribers/AccountCentre/UsageFeed",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/ViewingServiceBalanceDetails",
+              "path": "/docs/1.0.2.1/Subscribers/AccountCentre/ViewingServiceBalanceDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AddingTeamMembers",
+              "path": "/docs/1.0.2.1/Subscribers/AddingTeamMembers",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/Autoscale/CreatingAutoscaleGroups",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/Autoscale/Modifying Configurations",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/Autoscale/Modifying Configurations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/Autoscale/ViewingAutoscaleGroups",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/KubernetesDashboard",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingAlerts",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingNetworks",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingVolume",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ViewingGraphs",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/CreatingRHELInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/CreatingRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingAlerts",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingNetworks",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingVolume",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingGraphs",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingRHELInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingUtilisation",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/RHELInstances/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/CreatingWindowsInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/Managing Instance Restore Points",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingAlerts",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingNetworks",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingVolume",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingGraphs",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingUtilisation",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingWindowsInstances",
+              "path": "/docs/1.0.2.1/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/GettingStartedonYntraaCloud",
+              "path": "/docs/1.0.2.1/Subscribers/GettingStartedonYntraaCloud",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/intro",
+              "path": "/docs/1.0.2.1/Subscribers/intro",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs",
+              "path": "/docs/1.0.2.1/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Other Services/ServicesOffered",
+              "path": "/docs/1.0.2.1/Subscribers/Other Services/ServicesOffered",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Other Services/SubscribingtoaService",
+              "path": "/docs/1.0.2.1/Subscribers/Other Services/SubscribingtoaService",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/SigningIn",
+              "path": "/docs/1.0.2.1/Subscribers/SigningIn",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/SigningUp",
+              "path": "/docs/1.0.2.1/Subscribers/SigningUp",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/CreatingDataDisk",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDataDisk",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ManagingOperations",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ManagingOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ViewingBlockVolumes",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails",
+              "path": "/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/SystemRequirements",
+              "path": "/docs/1.0.2.1/Subscribers/SystemRequirements",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/AddingVPNGateways",
+              "path": "/docs/1.0.2.1/Subscribers/ToolsandUtilities/AddingVPNGateways",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages",
+              "path": "/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints",
+              "path": "/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/ManagingSSHKeyPairs",
+              "path": "/docs/1.0.2.1/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/network-and-security",
+              "path": "/docs/1.0.2.1/category/network-and-security",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/virtual-private-clouds",
+              "path": "/docs/1.0.2.1/category/virtual-private-clouds",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/nat-gateways",
+              "path": "/docs/1.0.2.1/category/nat-gateways",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/l2-networks",
+              "path": "/docs/1.0.2.1/category/l2-networks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/virtual-firewalls",
+              "path": "/docs/1.0.2.1/category/virtual-firewalls",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/load-balancer-instances",
+              "path": "/docs/1.0.2.1/category/load-balancer-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/compute",
+              "path": "/docs/1.0.2.1/category/compute",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/windows-instances",
+              "path": "/docs/1.0.2.1/category/windows-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/rhel-instances",
+              "path": "/docs/1.0.2.1/category/rhel-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/other-linux-instances",
+              "path": "/docs/1.0.2.1/category/other-linux-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/managed-kubernetes",
+              "path": "/docs/1.0.2.1/category/managed-kubernetes",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/autoscale",
+              "path": "/docs/1.0.2.1/category/autoscale",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/storage",
+              "path": "/docs/1.0.2.1/category/storage",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/block-volumes",
+              "path": "/docs/1.0.2.1/category/block-volumes",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/object-storage-buckets",
+              "path": "/docs/1.0.2.1/category/object-storage-buckets",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/other-services",
+              "path": "/docs/1.0.2.1/category/other-services",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/tools-and-utilities",
+              "path": "/docs/1.0.2.1/category/tools-and-utilities",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/account-centre",
+              "path": "/docs/1.0.2.1/category/account-centre",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/other-services-1",
+              "path": "/docs/1.0.2.1/category/other-services-1",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "/category/cloud-assure-services",
+              "path": "/docs/1.0.2.1/category/cloud-assure-services",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "/category/storage-as-a-service",
+              "path": "/docs/1.0.2.1/category/storage-as-a-service",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "/category/managed-solutions",
+              "path": "/docs/1.0.2.1/category/managed-solutions",
+              "sidebar": "sidebar2"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "sidebar1": {
+              "link": {
+                "path": "/docs/1.0.2.1/Subscribers/intro",
+                "label": "Subscribers/intro"
+              }
+            },
+            "sidebar2": {
+              "link": {
+                "path": "/docs/1.0.2.1/FAQs/",
+                "label": "FAQs/FAQs"
+              }
+            },
+            "sidebar3": {
+              "link": {
+                "path": "/docs/1.0.2.1/Knowledgebase/IPv4Networking",
+                "label": "Knowledgebase/IPv4Networking"
+              }
+            },
+            "sidebar4": {
+              "link": {
+                "path": "/docs/1.0.2.1/ReleaseNotes/",
+                "label": "ReleaseNotes/ReleaseNotes"
+              }
+            }
+          }
+        },
+        {
+          "name": "1.0.0.0",
+          "label": "1.0.0.0",
+          "isLast": false,
+          "path": "/docs/1.0.0.0",
+          "mainDocId": "Subscribers/intro",
+          "docs": [
+            {
+              "id": "FAQs/FAQs",
+              "path": "/docs/1.0.0.0/FAQs/",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/ManagedSolutions/ManagedDatabases",
+              "path": "/docs/1.0.0.0/FAQs/ManagedSolutions/ManagedDatabases",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/ManagedSolutions/ResiliencyAssuranceService",
+              "path": "/docs/1.0.0.0/FAQs/ManagedSolutions/ResiliencyAssuranceService",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory",
+              "path": "/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/AssesmentandAdvisory",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/CloudAssure",
+              "path": "/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/CloudAssure",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/MigrationAssist",
+              "path": "/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/MigrationAssist",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/CloudAssureServices/ProfessionalService",
+              "path": "/docs/1.0.0.0/FAQs/Other Services/CloudAssureServices/ProfessionalService",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/StorageasaService/File Storage",
+              "path": "/docs/1.0.0.0/FAQs/Other Services/StorageasaService/File Storage",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "FAQs/Other Services/StorageasaService/ObjectStorage",
+              "path": "/docs/1.0.0.0/FAQs/Other Services/StorageasaService/ObjectStorage",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "Knowledgebase/DifferenceBetweenL2NetworksandVPC",
+              "path": "/docs/1.0.0.0/Knowledgebase/DifferenceBetweenL2NetworksandVPC",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/IPv4Networking",
+              "path": "/docs/1.0.0.0/Knowledgebase/IPv4Networking",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisaVirtualFirewallintheCloud",
+              "path": "/docs/1.0.0.0/Knowledgebase/WhatisaVirtualFirewallintheCloud",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisaVPC",
+              "path": "/docs/1.0.0.0/Knowledgebase/WhatisaVPC",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisInstances",
+              "path": "/docs/1.0.0.0/Knowledgebase/WhatisInstances",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WhatisIPAddressSubnetTierandCIDR",
+              "path": "/docs/1.0.0.0/Knowledgebase/WhatisIPAddressSubnetTierandCIDR",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "Knowledgebase/WorkingwithVPNConnectionsinaVPC",
+              "path": "/docs/1.0.0.0/Knowledgebase/WorkingwithVPNConnectionsinaVPC",
+              "sidebar": "sidebar3"
+            },
+            {
+              "id": "ReleaseNotes/ReleaseNotes",
+              "path": "/docs/1.0.0.0/ReleaseNotes/",
+              "sidebar": "sidebar4"
+            },
+            {
+              "id": "Subscribers/AccountCentre/AccountProfile",
+              "path": "/docs/1.0.0.0/Subscribers/AccountCentre/AccountProfile",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/AddingCreditPoints",
+              "path": "/docs/1.0.0.0/Subscribers/AccountCentre/AddingCreditPoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/SubscriptionsandServices",
+              "path": "/docs/1.0.0.0/Subscribers/AccountCentre/SubscriptionsandServices",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/UnbilledCharges",
+              "path": "/docs/1.0.0.0/Subscribers/AccountCentre/UnbilledCharges",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/UsageFeed",
+              "path": "/docs/1.0.0.0/Subscribers/AccountCentre/UsageFeed",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AccountCentre/ViewingServiceBalanceDetails",
+              "path": "/docs/1.0.0.0/Subscribers/AccountCentre/ViewingServiceBalanceDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/AddingTeamMembers",
+              "path": "/docs/1.0.0.0/Subscribers/AddingTeamMembers",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/Autoscale/CreatingAutoscaleGroups",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/Autoscale/CreatingAutoscaleGroups",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/Autoscale/Modifying Configurations",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/Autoscale/Modifying Configurations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/Autoscale/ViewingAutoscaleGroups",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/Autoscale/ViewingAutoscaleGroups",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/AccessingaClusterusingtheCommandLine",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/Accessingthekubernetesdashboard",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/BackupingandRestoringETCD",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/CreatingaKubernetesCluster",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/InstallingACSCSIDriveronK8sCluster",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/InstallingPrometheusandGrafana",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/KubernetesDashboard",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/KubernetesDashboard",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ManagingKubernetesClusterOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ManagingNetworkRules",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ScalingKubernetesClusters",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/StoppingandStartingaKubernetesCluster",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusterDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/ManagedKubernetes/ViewingKubernetesClusters",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ConnectingtoaLinuxInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingAlerts",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingInstanceRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingLinuxInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingNetworks",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ManagingVolume",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ReconfiguringLinuxInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/Viewing Details of Linux Instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ViewingGraphs",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingLinuxInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/OtherLinuxInstances/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/CreatingRHELInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/CreatingRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingAlerts",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingInstanceRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingNetworks",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingRHELInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ManagingVolume",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingDetailsofRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingGraphs",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingRHELInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingRHELInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/RHELInstances/ViewingUtilisation",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/RHELInstances/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/CreatingWindowsInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/CreatingWindowsInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/Managing Instance Restore Points",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/Managing Instance Restore Points",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingAlerts",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingNetworks",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingVolume",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ManagingWindowInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ReconfiguringWindowInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingGraphs",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingUtilisation",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Compute/WindowsInstances/ViewingWindowsInstances",
+              "path": "/docs/1.0.0.0/Subscribers/Compute/WindowsInstances/ViewingWindowsInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/GettingStartedonYntraaCloud",
+              "path": "/docs/1.0.0.0/Subscribers/GettingStartedonYntraaCloud",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/intro",
+              "path": "/docs/1.0.0.0/Subscribers/intro",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/AddinganL2Networks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/ManagingL2NetworksOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/L2 Networks/ViewingL2Networks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/AccessingtheAlteonLBIControlPanel",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/CreatingaLoadBalancerInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingInstanceRestorePoint",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingLoadBalanceInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ManagingNetworks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ReconfiguringLoadBalancerInstance",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/LoadBalancerInstances/ViewingLoadBalancerInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ManagingIPAddresses",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ManagingNATGatewayOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/StartingandStoppingaNATGateway",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGatewayInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/NATGateways/ViewingNATGateways",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/CreatingaVirtualFirewall",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingAlerts",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingFirewallInstanceOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingInstanceRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ManagingVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/NetworkingManagement",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ReconfiguringVirtualFirewall",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingGraphs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingUtilisation",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewallInstanceDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualFirewall/ViewingVirtualFirewalls",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs",
+              "path": "/docs/1.0.0.0/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ViewingVPCs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Other Services/ServicesOffered",
+              "path": "/docs/1.0.0.0/Subscribers/Other Services/ServicesOffered",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Other Services/SubscribingtoaService",
+              "path": "/docs/1.0.0.0/Subscribers/Other Services/SubscribingtoaService",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/SigningIn",
+              "path": "/docs/1.0.0.0/Subscribers/SigningIn",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/SigningUp",
+              "path": "/docs/1.0.0.0/Subscribers/SigningUp",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/CreatingDataDisk",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingDataDisk",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingDiskRestorePointsandVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/CreatingRestorePointSchedules",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ManagingOperations",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ManagingOperations",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ResizingtheBlockVolume",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/BlockVolumes/ViewingBlockVolumes",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails",
+              "path": "/docs/1.0.0.0/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/SystemRequirements",
+              "path": "/docs/1.0.0.0/Subscribers/SystemRequirements",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/AddingVPNGateways",
+              "path": "/docs/1.0.0.0/Subscribers/ToolsandUtilities/AddingVPNGateways",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages",
+              "path": "/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingCustomTemplatesandImages",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints",
+              "path": "/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingInstanceandDiskRestorePoints",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "Subscribers/ToolsandUtilities/ManagingSSHKeyPairs",
+              "path": "/docs/1.0.0.0/Subscribers/ToolsandUtilities/ManagingSSHKeyPairs",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/network-and-security",
+              "path": "/docs/1.0.0.0/category/network-and-security",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/virtual-private-clouds",
+              "path": "/docs/1.0.0.0/category/virtual-private-clouds",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/nat-gateways",
+              "path": "/docs/1.0.0.0/category/nat-gateways",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/l2-networks",
+              "path": "/docs/1.0.0.0/category/l2-networks",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/virtual-firewalls",
+              "path": "/docs/1.0.0.0/category/virtual-firewalls",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/load-balancer-instances",
+              "path": "/docs/1.0.0.0/category/load-balancer-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/compute",
+              "path": "/docs/1.0.0.0/category/compute",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/windows-instances",
+              "path": "/docs/1.0.0.0/category/windows-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/rhel-instances",
+              "path": "/docs/1.0.0.0/category/rhel-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/other-linux-instances",
+              "path": "/docs/1.0.0.0/category/other-linux-instances",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/managed-kubernetes",
+              "path": "/docs/1.0.0.0/category/managed-kubernetes",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/autoscale",
+              "path": "/docs/1.0.0.0/category/autoscale",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/storage",
+              "path": "/docs/1.0.0.0/category/storage",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/block-volumes",
+              "path": "/docs/1.0.0.0/category/block-volumes",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/object-storage-buckets",
+              "path": "/docs/1.0.0.0/category/object-storage-buckets",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/other-services",
+              "path": "/docs/1.0.0.0/category/other-services",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/tools-and-utilities",
+              "path": "/docs/1.0.0.0/category/tools-and-utilities",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/account-centre",
+              "path": "/docs/1.0.0.0/category/account-centre",
+              "sidebar": "sidebar1"
+            },
+            {
+              "id": "/category/other-services-1",
+              "path": "/docs/1.0.0.0/category/other-services-1",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "/category/cloud-assure-services",
+              "path": "/docs/1.0.0.0/category/cloud-assure-services",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "/category/storage-as-a-service",
+              "path": "/docs/1.0.0.0/category/storage-as-a-service",
+              "sidebar": "sidebar2"
+            },
+            {
+              "id": "/category/managed-solutions",
+              "path": "/docs/1.0.0.0/category/managed-solutions",
+              "sidebar": "sidebar2"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "sidebar1": {
+              "link": {
+                "path": "/docs/1.0.0.0/Subscribers/intro",
+                "label": "Subscribers/intro"
+              }
+            },
+            "sidebar2": {
+              "link": {
+                "path": "/docs/1.0.0.0/FAQs/",
+                "label": "FAQs/FAQs"
+              }
+            },
+            "sidebar3": {
+              "link": {
+                "path": "/docs/1.0.0.0/Knowledgebase/IPv4Networking",
+                "label": "Knowledgebase/IPv4Networking"
+              }
+            },
+            "sidebar4": {
+              "link": {
+                "path": "/docs/1.0.0.0/ReleaseNotes/",
+                "label": "ReleaseNotes/ReleaseNotes"
               }
             }
           }

@@ -10,9 +10,9 @@ To create a Linux instance, follow these steps:
 1. Navigate to **Compute > Other Linux Instances**. The following screen appears:
    ![Linux Instance List](img/linuxinstancelist.png)
 2. Click the **New Linux Instance** button. The following screen appears: 
-   ![Creating Linux](img/creatinglinuxnew.png)
+   ![Creating Linux](img/linuxnewavailaibilityzone.png)
    ![Compute Pack](img/computepacknew.png)
-   ![Costs Summary](img/costsummarynew.png)
+   ![Costs Summary](img/estimatecost.png)
 3. Select Availability Zone, which is the geographical region where your Instance deploys.
 4. Select a VPC or VNF network from the **Select Network Destination** dropdown, and select the appropriate tier listed in network.
 	:::note
@@ -29,7 +29,8 @@ To create a Linux instance, follow these steps:
 10. Enter the name for your Linux instance in **Name Your Linux Instance**.
 11. Select the **I have read and agreed to the End User License Agreement and Privacy Policy** option, and then click **Buy Hourly** or **Buy Monthly** button. The following screen appears:
    ![Confirm Purchase](img/confirmpurchasenew.png)
-12. Click the **Confirm** button. The Linux Instance is created.
+12. If a discount code is available, you can select and apply it to avail the discount on your purchase.
+13. Click the **Confirm** button. The Linux Instance is created.
 
 
 

@@ -7,7 +7,7 @@ export default {
   "title": "Yntraa Cloud Technical Documentation",
   "tagline": "Welcome to Yntraa Cloud! A powerful platform designed to simplify and enhance the management of your cloud and network services.\nExplore our comprehensive User Guide, helpful FAQs, and detailed Knowledge Base to streamline operations, automate tasks, and optimize your digital services.",
   "favicon": "img/favicon.ico",
-  "url": "https://docs.yntraacloud.ai",
+  "url": "https://yntraacloud.ai",
   "baseUrl": "/",
   "organizationName": "",
   "projectName": "",
@@ -23,7 +23,7 @@ export default {
   },
   "stylesheets": [
     {
-      "href": "https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap",
+      "href": "https://googleapis.com",
       "rel": "stylesheet"
     }
   ],
@@ -32,20 +32,32 @@ export default {
       "classic",
       {
         "docs": {
-          "sidebarPath": "C:\\Users\\prkumar\\yntraa\\sidebars.js"
+          "sidebarPath": "C:\\Users\\ysharma\\yntraa\\sidebars.js",
+          "includeCurrentVersion": false,
+          "versions": {
+            "1.3.0.0": {
+              "badge": true
+            },
+            "1.0.2.1": {
+              "badge": true
+            },
+            "1.0.0.0": {
+              "badge": true
+            }
+          }
         },
         "blog": {
           "showReadingTime": true
         },
         "theme": {
-          "customCss": "C:\\Users\\prkumar\\yntraa\\src\\css\\custom.css"
+          "customCss": "C:\\Users\\ysharma\\yntraa\\src\\css\\custom.css"
         }
       }
     ]
   ],
   "plugins": [
     [
-      "C:\\Users\\prkumar\\yntraa\\node_modules\\@easyops-cn\\docusaurus-search-local\\dist\\server\\server\\index.js",
+      "C:\\Users\\ysharma\\yntraa\\node_modules\\@easyops-cn\\docusaurus-search-local\\dist\\server\\server\\index.js",
       {
         "hashed": true
       }
@@ -93,7 +105,32 @@ export default {
           "label": "Release Notes"
         },
         {
-          "href": "https://portal.yntraacloud.ai",
+          "type": "html",
+          "position": "right",
+          "className": "navbar-ver-label",
+          "value": "Version"
+        },
+        {
+          "type": "docsVersionDropdown",
+          "position": "right",
+          "className": "navbar-ver-dropdown",
+          "dropdownItemsBefore": [],
+          "dropdownItemsAfter": []
+        },
+        {
+          "type": "dropdown",
+          "label": "Resources",
+          "position": "left",
+          "items": [
+            {
+              "label": "One Yotta User Guide",
+              "href": "/PDFs/OneYottaUserGuide.pdf",
+              "target": "_blank"
+            }
+          ]
+        },
+        {
+          "href": "https://yntraacloud.ai",
           "label": "Yntraa Cloud Platform",
           "position": "right",
           "className": "button button--primary"

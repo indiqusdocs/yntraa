@@ -10,9 +10,9 @@ To a create a load balancer instance, follow these steps:
 1. Navigate to **Network and Security > Load Balancers**. The following screen appears: 
    ![Load Balance Instance](img/lbiwindow.png)
  2. Click the **New Load Balancer Instance** button. The following screen appears:
-   ![LBI Components](img/lbicomponents.png)
-   ![LBI Configuration](img/lbconfig.png)
-   ![Cost and Summary](img/lbcost.png)
+   ![LBI Components](img/lbnewaz.png)
+   ![LBI Configuration](img/lbicomponents.png)
+   ![Cost and Summary](img/costestimate.png)
 3. Select an Availability Zone, which is the geographical region where your instance will be deployed.
 4. In the **Select Network Destination**, specify the VPC and subnet.
 5. **Select Load Balancer Version**.
@@ -20,7 +20,8 @@ To a create a load balancer instance, follow these steps:
 7. Enter name in **Name Your Load Balancer Instance**.
 8. Select the **I have read and agreed to the End User License Agreement and Privacy Policy** option, and click the **Buy Monthly** button. The following screen appears: 
    ![Confirm LBI Purchase](img/confirmlbipurchase.png)
-9. Click the **Confirm** button. 
+9. If a discount code is available, you can select and apply it to avail the discount on your purchase.
+10. Click the **Confirm** button. 
 
 
 
