@@ -57,6 +57,13 @@ const config = {
     },
   ],
   
+  scripts: [
+			{
+			src: '/js/video-popup.js',
+			defer: true,
+			},
+			],
+			
   presets: [
     [
       'classic',
