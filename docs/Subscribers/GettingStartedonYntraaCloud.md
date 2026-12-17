@@ -2,6 +2,9 @@
 sidebar_position: 6
 ---
 # Getting Started
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/GettingStartedonYntraaCloud.mp4">▶︎ Watch Video</a>  
+</div>
 
 This section guides you through the basic steps to create and launch your first workload on the Yntraa Cloud portal. You will learn how to set up the required networking components, choose the right compute resources, configure storage and access settings, apply security rules, and finally create a customer workload instance.
 

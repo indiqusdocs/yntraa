@@ -27,13 +27,19 @@ export default {
       "rel": "stylesheet"
     }
   ],
+  "scripts": [
+    {
+      "src": "/js/video-popup.js",
+      "defer": true
+    }
+  ],
   "presets": [
     [
       "classic",
       {
         "docs": {
           "sidebarPath": "C:\\Users\\ysharma\\yntraa\\sidebars.js",
-          "includeCurrentVersion": false,
+          "includeCurrentVersion": true,
           "versions": {
             "1.3.0.0": {
               "badge": true
@@ -43,6 +49,10 @@ export default {
             },
             "1.0.0.0": {
               "badge": true
+            },
+            "current": {
+              "label": "Next (WIP)",
+              "path": "next"
             }
           }
         },
@@ -377,7 +387,6 @@ export default {
   ],
   "customFields": {},
   "themes": [],
-  "scripts": [],
   "headTags": [],
   "clientModules": [],
   "titleDelimiter": "|",

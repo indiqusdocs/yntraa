@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/ReleaseNotes/ReleaseNotes.md",
+                "file": "docs/Subscribers/GettingStartedonYntraaCloud.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "ReleaseNotes"
+              "title": "GettingStartedonYntraaCloud"
             }
           }
         ]
@@ -176,6 +176,8 @@
   },
   "active": "eb02fbfee90e81be",
   "lastOpenFiles": [
+    "docs/Subscribers/intro.md",
+    "docs/ReleaseNotes/ReleaseNotes.md",
     "build/sitemap.xml",
     "build/docs/category/windows-instances/index.html",
     "build/docs/category/virtual-private-clouds/index.html",
@@ -186,11 +188,9 @@
     "build/docs/category/storage-as-a-service/index.html",
     "build/docs/category/l2-networks/index.html",
     "build/docs/category/other-services-1/index.html",
-    "build/docs/category/rhel-instances/index.html",
     "build/assets/images/vfconfignew-25677b2df4b9e03ccdc78ae10cbb7788.png",
     "build/icons/home.svg",
     "docs/Subscribers/Compute/RHELInstances/CreatingRHELInstances.md",
-    "docs/ReleaseNotes/ReleaseNotes.md",
     "docs/Subscribers/Compute/RHELInstances/img/estimatecost.png",
     "docs/Subscribers/Compute/OtherLinuxInstances/CreatingLinuxInstances.md",
     "docs/Subscribers/Compute/OtherLinuxInstances/img/linuxnewavailaibilityzone.png",
