@@ -2,6 +2,10 @@
 sidebar_position: 3
 ---
 # Signing Up
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/SigningUp.mp4">▶︎ Watch Video</a>  
+</div>
+
 
 The cloud portal provides a secure web-based interface for managing your cloud resources. Sign up to create an account and gain access to the portal's features and services.
 

@@ -38,8 +38,8 @@ export default {
       "classic",
       {
         "docs": {
-          "sidebarPath": "C:\\Users\\ysharma\\yntraa\\sidebars.js",
-          "includeCurrentVersion": true,
+          "sidebarPath": "C:\\Users\\prkumar\\yntraa\\sidebars.js",
+          "includeCurrentVersion": false,
           "versions": {
             "1.3.0.0": {
               "badge": true
@@ -49,10 +49,6 @@ export default {
             },
             "1.0.0.0": {
               "badge": true
-            },
-            "current": {
-              "label": "Next (WIP)",
-              "path": "next"
             }
           }
         },
@@ -60,14 +56,14 @@ export default {
           "showReadingTime": true
         },
         "theme": {
-          "customCss": "C:\\Users\\ysharma\\yntraa\\src\\css\\custom.css"
+          "customCss": "C:\\Users\\prkumar\\yntraa\\src\\css\\custom.css"
         }
       }
     ]
   ],
   "plugins": [
     [
-      "C:\\Users\\ysharma\\yntraa\\node_modules\\@easyops-cn\\docusaurus-search-local\\dist\\server\\server\\index.js",
+      "C:\\Users\\prkumar\\yntraa\\node_modules\\@easyops-cn\\docusaurus-search-local\\dist\\server\\server\\index.js",
       {
         "hashed": true
       }
