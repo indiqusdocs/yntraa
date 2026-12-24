@@ -2,6 +2,9 @@
 sidebar_position: 5
 ---
 # Adding Team Members
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/AddingTeamMembers.mp4">▶︎ Watch Video</a>  
+</div>
 
 **[One Yotta](https://account.yotta.com)** is Yotta’s unified customer portal that provides a single, secure platform to manage your account, services, assets, billing, and infrastructure monitoring. It centralizes essential management tasks, giving you complete visibility into your environment and enabling you to efficiently manage single or multiple deployments through an intuitive dashboard. 
 

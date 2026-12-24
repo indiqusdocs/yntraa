@@ -2,6 +2,9 @@
 sidebar_position: 4
 ---
 # Signing In
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/SigningIn.mp4">▶︎ Watch Video</a>  
+</div>
 
 The Yntraa Cloud portal is a secure web-based interface for accessing and managing your cloud resources. Sign in to authenticate your account and access the features and services available.
 

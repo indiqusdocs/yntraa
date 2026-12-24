@@ -39,7 +39,7 @@ export default {
       {
         "docs": {
           "sidebarPath": "C:\\Users\\prkumar\\yntraa\\sidebars.js",
-          "includeCurrentVersion": false,
+          "includeCurrentVersion": true,
           "versions": {
             "1.3.0.0": {
               "badge": true
@@ -49,6 +49,10 @@ export default {
             },
             "1.0.0.0": {
               "badge": true
+            },
+            "current": {
+              "label": "Next (WIP)",
+              "path": "next"
             }
           }
         },
