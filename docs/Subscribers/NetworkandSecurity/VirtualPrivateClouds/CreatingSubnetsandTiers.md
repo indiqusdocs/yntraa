@@ -2,6 +2,9 @@
 sidebar_position: 4
 ---
 # Creating Subnets and Tiers
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/CreatingSubnetsandTiers.mp4">▶︎ Watch Video</a>  
+</div>
 
 A VPC subnet is a smaller, segmented network within a VPC that helps organise and isolate cloud resources, while tiers define how these subnets are structured for different application layers.
 

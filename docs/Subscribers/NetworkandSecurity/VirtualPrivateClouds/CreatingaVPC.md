@@ -2,6 +2,9 @@
 sidebar_position: 1
 ---
 # Creating a VPC
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/CreatingaVPC.mp4">▶︎ Watch Video</a>  
+</div>
 
 A Virtual Private Cloud (VPC) is a private virtual network that provides a secure environment for your cloud resources. It helps you organize and manage your network while controlling communication between resources.
 
