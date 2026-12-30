@@ -2,6 +2,9 @@
 sidebar_position: 5
 ---
 # Adding IPv4 Addresses and Rules
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/AddingIPv4Addresses.mp4">▶︎ Watch Video</a>  
+</div>
 
 Additional IPv4 addresses provide extra public network endpoints for resources within a Virtual Private Cloud (VPC). After an IPv4 address is added, you can configure network rules, such as load balancing, port forwarding, and Static NAT, to control how incoming traffic is routed and made accessible. This enables flexible network connectivity while supporting application availability and secure access.
 
@@ -28,7 +31,10 @@ This section comprises of the following sub-sections:
 - [Configuring Static NAT](#configuring-static-nat)
 </div>
 
-## Configuring Load Balancing 
+## Configuring Load Balancing
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/ConfiguringLoadBalancing">▶︎ Watch Video</a>  
+</div>
 
 Load balancing helps distribute traffic across multiple instances to improve performance and availability. By creating a load balancing rule in your VPC, you define how traffic is routed and can easily manage which instances handle the load.
 

@@ -13,6 +13,9 @@ This section comprises of the following sub-sections:
 </div>
 
 ## Adding an Instances to a VPC
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/AddinganInstancestoaVPC.mp4">▶︎ Watch Video</a>  
+</div>
 
 Adding instances to a VPC to deploy compute resources within your private network. This allows you to connect workloads to a secure and controlled environment and ensure they operate within your defined cloud infrastructure.
 

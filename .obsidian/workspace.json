@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers.md",
+                "file": "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "CreatingSubnetsandTiers"
+              "title": "AddingIPv4AddressesandRules"
             }
           }
         ],
@@ -197,19 +197,21 @@
   },
   "active": "2983368a0d205f6a",
   "lastOpenFiles": [
-    "static/videos/DeletingaNetworkTier.mp4",
-    "static/videos/ReplacinganACL.mp4",
-    "static/videos/RestartingaNetworkTier.mp4",
-    "static/videos/CreatingSubnetsandTiers.mp4",
+    "build/assets/js/main.f9391c77.js",
+    "build/assets/js/main.f9391c77.js.LICENSE.txt",
+    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket/index.html",
+    "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDataDisk/index.html",
+    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances.md",
+    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers.md",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC.md",
     "docs/Subscribers/SigningIn.md",
-    "static/videos/AddingTeamMembers.mp4",
-    "static/videos/AddingTeamMembers (1).mp4",
-    "build/search-index.json",
-    "build/sitemap.xml",
-    "build/docs/Subscribers/SystemRequirements/index.html",
-    "build/docs/Subscribers/SystemRequirements",
-    "build/docs/Subscribers/SigningUp/index.html",
     "build/icons/home.svg",
     "build/img/favicon.png",
     "build/img/sps.png",
