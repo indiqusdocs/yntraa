@@ -197,6 +197,8 @@
   },
   "active": "2983368a0d205f6a",
   "lastOpenFiles": [
+    "static/videos/ConfiguringStaticNAT.mp4",
+    "static/videos/ConfiguringPortForwarding.mp4",
     "build/assets/js/main.f9391c77.js",
     "build/assets/js/main.f9391c77.js.LICENSE.txt",
     "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucketDetails/index.html",
@@ -206,8 +208,6 @@
     "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket/index.html",
     "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes/index.html",
     "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage/index.html",
-    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/AddingObjectinBucket/index.html",
-    "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/CreatingDataDisk/index.html",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances.md",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers.md",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC.md",

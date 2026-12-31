@@ -65,6 +65,9 @@ Once the load balancer rule has been created, the **Port Forwarding Rule** and *
 To verify the load balancer configuration, log into each instance behind it, create an **index.html** file with different content on each, and access the public IP address from your browser. If configured correctly, each browser page refresh should take turns in loading the two index.html pages.
 
 ## Configuring Port Forwarding
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/ConfiguringPortForwarding.mp4">▶︎ Watch Video</a>  
+</div>
 
 A Port Forwarding rule is required for accessing the instances contained in a VPC. Since instances in a VPC only have a private IP address, a public IP address is required for each instances that you want to access from your terminal.
 
@@ -96,7 +99,9 @@ A Port-Forwarding IP address can be used to configure multiple Port-Forwarding a
 :::
 
 ## Configuring Static NAT
-
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/ConfiguringStaticNAT.mp4">▶︎ Watch Video</a>  
+</div>
 A Static NAT rule maps a public IP address to the private IP address of a instance, allowing direct access from external networks. Configure a Static NAT rule to assign a dedicated public IP address to a instance and enable consistent inbound connectivity.
 
 To configure Static NAT, follow these steps:
