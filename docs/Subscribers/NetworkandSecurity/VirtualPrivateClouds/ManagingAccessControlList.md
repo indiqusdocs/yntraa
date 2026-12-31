@@ -2,6 +2,9 @@
 sidebar_position: 6
 ---
 # Managing Access Control List
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/ManagingAccessControlList.mp4">▶︎ Watch Video</a>  
+</div>
 
 Access Control Lists (ACLs) in a Virtual Private Cloud (VPC) help control and manage network traffic by defining access rules for resources. ACL management includes creating ACLs, updating their names, adding or modifying rules, applying ACLs to network tiers, and removing ACLs when they are no longer required. These operations help maintain effective network access control and security policies within the VPC.
 
@@ -108,7 +111,7 @@ To delete an ACL, follow these steps:
    ![Delete ACL](img/deleteaclicon.png)
 5. Click the **Delete** icon (highlighted in red). The following screen appears: 
    ![Deleting ACL](img/deletingacl.png)
-6. Click the **Delete Access Control List** button. 
+6. Select the **I confirm that I have delinked all tiers from the Access Control List** option and Click the **Delete Access Control List** button. 
 
 
 
