@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules.md",
+                "file": "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AddingIPv4AddressesandRules"
+              "title": "ManagingAccessControlList"
             }
           }
         ],
@@ -197,6 +197,7 @@
   },
   "active": "2983368a0d205f6a",
   "lastOpenFiles": [
+    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules.md",
     "static/videos/ConfiguringStaticNAT.mp4",
     "static/videos/ConfiguringPortForwarding.mp4",
     "build/assets/js/main.f9391c77.js",
@@ -207,7 +208,6 @@
     "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails/index.html",
     "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket/index.html",
     "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumes/index.html",
-    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/CreatingObjectStorage/index.html",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances.md",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers.md",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC.md",

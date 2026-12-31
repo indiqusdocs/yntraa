@@ -6,7 +6,7 @@ sidebar_position: 6
 Access Control Lists (ACLs) in a Virtual Private Cloud (VPC) help control and manage network traffic by defining access rules for resources. ACL management includes creating ACLs, updating their names, adding or modifying rules, applying ACLs to network tiers, and removing ACLs when they are no longer required. These operations help maintain effective network access control and security policies within the VPC.
 
 
-# Adding an ACL
+## Adding an ACL
 
 Adding an Access Control List (ACL) enables you to configure traffic filtering rules for your network. Use an ACL to control inbound and outbound traffic and help secure your network resources.
 
