@@ -33,7 +33,7 @@ This section comprises of the following sub-sections:
 
 ## Configuring Load Balancing
 <div style={{ textAlign: 'right' }}>  
-<a href="/videos/ConfiguringLoadBalancing">▶︎ Watch Video</a>  
+<a href="/videos/ConfiguringLoadBalancing.mp4">▶︎ Watch Video</a>  
 </div>
 
 Load balancing helps distribute traffic across multiple instances to improve performance and availability. By creating a load balancing rule in your VPC, you define how traffic is routed and can easily manage which instances handle the load.
