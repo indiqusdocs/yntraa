@@ -3,6 +3,9 @@ sidebar_position: 7
 ---
 
 # Reconfiguring a VPC
+<div style={{ textAlign: 'right' }}>  
+<a href="/videos/ReconfiguringaVPC.mp4">▶︎ Watch Video</a>  
+</div>
 
 The reconfigure section shows your current VPC subscription details and lets you update the networking pack based on changing requirements. It helps you adjust your network setup to better match your workload needs and keep your cloud environment optimized and up to date.
 

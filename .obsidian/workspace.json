@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList.md",
+                "file": "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ManagingAccessControlList"
+              "title": "ReconfiguringaVPC"
             }
           }
         ],
@@ -197,8 +197,12 @@
   },
   "active": "2983368a0d205f6a",
   "lastOpenFiles": [
-    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers.md",
+    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCOperations.md",
+    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances.md",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingAccessControlList.md",
+    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ReconfiguringaVPC.md",
+    "static/videos/ReconfiguringaVPC.mp4",
+    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingSubnetsandTiers.md",
     "static/videos/ManagingAccessControlList.mp4",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/AddingIPv4AddressesandRules.md",
     "static/videos/ConfiguringStaticNAT.mp4",
@@ -209,8 +213,6 @@
     "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/ViewingObjectStorageBucket/index.html",
     "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/IntegrationDetailsandFeatureList/index.html",
     "build/docs/1.0.2.1/Subscribers/Storage/BlockVolumes/ViewingBlockVolumeDetails/index.html",
-    "build/docs/1.0.2.1/Subscribers/Storage/ObjectStorageBuckets/DeletingObjectBucket/index.html",
-    "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/ManagingVPCInstances.md",
     "docs/Subscribers/NetworkandSecurity/VirtualPrivateClouds/CreatingaVPC.md",
     "docs/Subscribers/SigningIn.md",
     "build/icons/home.svg",
